@@ -1,0 +1,17 @@
+admission-crm/
+│
+├── server.js
+├── database/
+│   └── db.js
+├── middleware/
+│   └── roleMiddleware.js
+├── routes/
+│   ├── masterRoutes.js
+│   ├── applicantRoutes.js
+│   ├── admissionRoutes.js
+│   └── dashboardRoutes.js
+└── controllers/
+    ├── masterController.js
+    ├── applicantController.js
+    ├── admissionController.js
+    └── dashboardController.js
